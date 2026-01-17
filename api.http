@@ -1,0 +1,28 @@
+GET http://localhost:3000/Positions
+
+###
+GET /api/positions/9999
+
+###
+POST http://localhost:3000/Positions
+Content-Type: application/json
+
+{
+  "Title": "Developer",
+  "Description": " Eat sleep ",
+  "Level": 67
+}
+
+### 
+PUT http://localhost:3000/Positions/1
+Content-Type: application/json
+
+{
+  "Title": " Superhero",
+  "Description": " i am batman ",
+  "Level": 99
+}
+
+###
+DELETE http://localhost:3000/Positions/2
+
